@@ -14,4 +14,4 @@ def hello(name: str) -> None:
 @click.command("bye")
 @click.option("-n", "--name", type=click.STRING, default="nobody")
 def bye(name: str) -> None:
-    print(f"Bye bye {name}, have a nice day!")
+    print(f"Bye {name}, have a nice day!")
